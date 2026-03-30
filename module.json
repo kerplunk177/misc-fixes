@@ -1,0 +1,27 @@
+{
+    "id": "misc-fixes",
+    "title": "Misc Fixes",
+    "description": "An automation suite to grease the gears of PF2e combat.",
+    "version": "v2.0",
+    "compatibility": {
+      "minimum": "13",
+      "verified": "13"
+    },
+    "authors": [
+      {
+        "name": "Sean Wright"
+      }
+    ],
+    "relationships": {
+      "systems": [
+        {
+          "id": "pf2e",
+          "type": "system",
+          "compatibility": {}
+        }
+      ]
+    },
+    "esmodules": [
+      "scripts/main.js"
+    ]
+  }
